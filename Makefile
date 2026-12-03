@@ -21,6 +21,12 @@ slides: title
 dev:
 	hugo server --disableFastRender --bind 0.0.0.0 --port 1313
 
+.PHONY: resume
+resume:
+	mkdir -p tmp/resume static/resume
+	uvx --python 3.13 --from 'rendercv[full]==2.8' rendercv render data/resume/cv.yaml --output-folder ../../tmp/resume --dont-generate-markdown --dont-generate-png
+	cp tmp/resume/Che_Chia_Chang_CV.pdf static/resume/Che_Chia_Chang_CV.pdf
+
 prod:
 	git restore docs
 	hugo server --disableFastRender -e production --bind 0.0.0.0 --port 1313

@@ -3,6 +3,11 @@ Source Code of My Github Page
 
 [https://chechia.net](https://chechia.net)
 
+### Resume
+
+Edit `data/resume/cv.yaml`; `/resume/` reads it directly.
+Run `make resume` (requires `uv`) to update the downloadable PDF.
+
 ### hugo
 
 ```

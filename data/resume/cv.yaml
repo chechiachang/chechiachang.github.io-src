@@ -1,0 +1,274 @@
+# Converted from Che_Chia_Chang_CV.pdf, dated February 13, 2023.
+# "present" reflects the source PDF; no career details have been updated.
+cv:
+  name: Che Chia Chang
+  headline: DevOps · Back-End Developer
+  phone: '+886 963178175'
+  email: chechiachang999@gmail.com
+  website: https://chechia.net
+  social_networks:
+    - network: GitHub
+      username: chechiachang
+    - network: LinkedIn
+      username: david-chang-92194a4a
+  sections:
+    Summary:
+      - '“Live as if you were to die tomorrow. Learn as if you were to live forever”'
+      - >-
+        9+ years DevOps experience in cloud infrastructure (Google Cloud Platform),
+        container, and Kubernetes development. 3+ years experience in Back-End
+        development with Java and Go. Vim lover. Enjoy automate all daily tasks
+        with pipelines and cronjob shell scripts. Spend most of time surveying
+        new technologies and interesting tools. Love doing public presentations.
+        Love writing technical blogs about Kubernetes and DevOps. Check
+        https://chechia.net/ for my latest activities. Co-organize Golang Taipei Meetup.
+    Work Experience:
+      - company: Maicoin
+        position: Senior Site Reliability Engineer
+        location: Taipei, Taiwan
+        start_date: '2020-09'
+        end_date: present
+        highlights:
+          - Designed and built infrastructure architecture on AWS to support development and production environment.
+          - Maintained self-hosted Kubernetes clusters, managed workload scheduling, load balancing, version upgrade, and access control.
+          - Calculated resource usage and service requirements to find balance between cost and product performance. Introduced auto-scaling tools to help further increase resource utilization.
+          - Maintained CI/CD pipeline with tools like Jenkins Pipeline, Groovy library, Argo CD, GitHub Actions.
+          - Maintained RDBMS databases like MySQL, AWS Aurora, PostgreSQL. Maintained time series databases like InfluxDB. Maintained caching systems like Redis and AWS ElastiCache.
+          - Maintained public and private Helm charts to deploy 3rd party tools and production applications to Kubernetes cluster.
+          - Introduced HashiCorp Vault as secret manager to provide secured channel for sensitive data exchange between micro-services.
+          - Managed AWS infrastructure with Terraform. Migrated 99+ percent of existing infrastructure to IaC-managed. Upgraded core Terraform version from 0.12.x to latest 1.2.x.
+          - Introduced Terraform automation to accelerate IaC workflow with tools like Atlantis, Gruntwork Pipeline, and Jenkins Pipeline.
+          - Maintained queuing service with RabbitMQ, AWS SQS.
+      - company: Silkrode
+        position: Senior DevOps Engineer
+        location: Taipei, Taiwan
+        start_date: '2020-05'
+        end_date: '2020-08'
+        highlights:
+          - Introduced infrastructure as code with Terraform to manage infrastructures on Google Cloud Platform. Reduce manual operational to minimal and ensure quality of infrastructure delivery.
+          - Introduced Tekton CD (a Kubernetes-native pipeline) as pipeline engine to automate CI/CD tasks and daily routines.
+          - Introduced Consul to manage/monitoring network services including infra-cluster, inter-cluster, inter-VPC, and inter-regional networks.
+          - Introduced Vault to manage sensitive data. Removed secrets from source code, environment variables, or unsafe configuration files.
+      - company: MachiX/Mithril
+        position: DevOps Engineer/Engineering Lead
+        location: Taipei, Taiwan
+        start_date: '2018-10'
+        end_date: '2019-12'
+        highlights:
+          - Led a 5-person engineering team to build and maintain the right cloud infrastructure architecture, balancing performance and resilience with cost. Reduced half of cost in infrastructure.
+          - Coordinated engineering team with PMs, marketing, CSs, and stakeholders.
+          - Developed fully-automated CI/CD pipeline from source code to test, to build, to production sites. No manual operation is required.
+          - Developed CI configurations for CI engines including Travis CI, Jenkins, and CircleCI.
+          - Maintained services on Google Cloud Platform including GCE, GKE, SQL, BigQuery.
+          - Maintained utility services to communicate with multiple blockchain nets.
+      - company: Linkernetworks
+        position: Back-End Engineer/DevOps Engineer
+        location: Taipei, Taiwan
+        start_date: '2017-06'
+        end_date: '2018-09'
+        highlights:
+          - Developed distributed service components to accelerate machine learning processes.
+          - Developed RESTful API server and integrate multiple Back-End services.
+          - Integrated core Kubernetes features to enhance cluster management.
+          - Developed CI/CD pipeline to deliver app to Kubernetes cluster using tools Jenkins/Travis CI.
+          - Developed installer to deploy Kubernetes clusters to GCP, AWS, Azure with Bash scripts and Ansible playbook.
+          - Provided multiple storage systems (GlusterFS, GCP Persistent Disk, host disk…) to serve as volumes on Kubernetes cluster.
+      - company: Logic Solutions, Inc
+        position: Back-End Engineer/Team Lead
+        location: Taipei, Taiwan
+        start_date: '2015-11'
+        end_date: '2017-06'
+        highlights:
+          - Led a 5-person team developing a Java-based enterprise solution.
+          - Coordinated human resources and platform resources between global offices.
+          - Designed the API interfaces and database architecture using MySQL, SQL Server and AWS RDS.
+          - Designed new service modules, designing database schema, object mapper, service tier, and RESTful API.
+          - Managed AWS platform with EC2, RDS resources integration.
+          - Introduced CI process with Jenkins; automated deployment process and pipeline to deliver to servers.
+          - Enhanced API integration test with Postman and Newman, integrated with Jenkins to monitor test coverage and software stability.
+      - company: Kingsbeam System Tech, Ltd
+        position: Back-End Engineer
+        location: New Taipei City, Taiwan
+        start_date: '2015-01'
+        end_date: '2015-10'
+        highlights:
+          - Involved in JSP web applications for IoT hardware integration.
+          - Implemented overall Android application logic and wrote API server for community service, along with lead engineer who designed bidding protocol on raw socket and implemented API server for bidding.
+    Conference:
+      - name: IThome DevOpsDay 2022
+        summary: Presenter for “Introducing Policy as Code for Terraform”
+        location: Taipei New Horizon, Taipei, Taiwan
+        date: '2022-09-15'
+        highlights:
+          - Shared failure stories on Kubernetes.
+          - https://devopsdays.tw/speaker-page/62
+      - name: COSCUP 2022
+        summary: Presenter for “Operating Time Series Database in K8s”
+        location: NTUST, Taipei, Taiwan
+        date: '2022-07-30'
+        highlights:
+          - Shared experiences about running time series DB on Kubernetes.
+          - https://coscup.org/2022/zh-TW/session/9HRTEC
+      - name: IThome Cloud & Edge Summit 2022
+        summary: Presenter for “Kubernetes Failure Stories”
+        location: Taipei International Convention Center, Taipei, Taiwan
+        date: '2022-07-26'
+        highlights:
+          - Shared failure stories on Kubernetes.
+          - https://cloudsummit.ithome.com.tw/2022/session-page/889
+      - name: IThome Cloud & Edge Summit 2021
+        summary: Presenter for “Key Management with HashiCorp Vault”
+        location: Taipei International Convention Center, Taipei, Taiwan
+        date: '2021-11-16'
+        highlights:
+          - Introduced HashiCorp Vault.
+      - name: Cloud Native Taiwan User Group End-Year Party 2020
+        summary: Presenter for “HashiCorp Vault for Kubernetes Apps on Public Cloud”
+        location: StarC - C.C. Work, Taipei, Taiwan
+        # The PDF prints "Dev. 08 2020"; interpreted as December 8.
+        date: '2020-12-08'
+        highlights:
+          - Shared experiences about running HashiCorp Vault for apps on Kubernetes.
+          - https://cloudsummit.ithome.com.tw/2021/session-page/12
+      - name: GDG DevFest Taipei 2018, Kaohsiung 2019
+        summary: Key Session Presenter
+        location: Taipei, Kaohsiung, Taiwan
+        date: Nov. 17 2018, Dec. 7 2019
+        highlights:
+          - A get started guide for a simple face recognition project.
+          - https://devfest-taipei-2018.firebaseapp.com/
+      - name: COSCUP 2018
+        summary: Presenter for “Let’s Read API Server Source Code”
+        location: NTUST, Taipei, Taiwan
+        date: '2018-08-11'
+        highlights:
+          - Introduced kube-apiserver from the aspect of source code.
+          - https://coscup.org/2018/programs/kubernetes-apiserver
+      - name: IThome Kubernetes Summit 2018
+        summary: Presenter for “Kubernetes Networking Overview”
+        location: NTUH International Convention Center, Taipei, Taiwan
+        date: '2018-06-04'
+        highlights:
+          - Provided a deep dive of Kubernetes networking models and implementations.
+          - https://k8s.ithome.com.tw/2018/index.html
+      - name: IThome Cloud & Edge Summit 2018
+        summary: Presenter for “Schedule GPU Resource on Kubernetes”
+        location: Taipei International Convention Center, Taipei, Taiwan
+        date: '2018-05-16'
+        highlights:
+          - Introduced auto GPU resource management on Kubernetes.
+          - '[Session](https://cloudsummit.ithome.com.tw/2018/speaker-inner.html#s3310)'
+      - name: Golang Taiwan User Group Meetup
+        summary: Active Speaker
+        location: Taipei, Taiwan
+        start_date: '2018-01'
+        end_date: present
+        highlights:
+          - Introduced GitHub API and how to programmatically use API with Go-GitHub.
+    Education:
+      - institution: NTU (National Taiwan University)
+        area: Department of Mechanic Engineering
+        location: Taipei, Taiwan
+        start_date: '2010-09'
+        end_date: '2013-12'
+    Community Activity:
+      - name: Golang Taipei User Group
+        summary: Co-Organizer & Speaker
+        location: Taipei, Taiwan
+        start_date: '2018-08'
+        end_date: present
+        highlights:
+          - Organized monthly meetup event to promote Golang community in Taiwan.
+          - https://www.meetup.com/golang-taipei-meetup
+      - name: SDN x Cloud Native Meetup Group
+        summary: Speaker
+        location: Taipei, Taiwan
+        start_date: '2018-02'
+        end_date: present
+        highlights:
+          - Provided session talks to introduce technology and development trend of Kubernetes.
+          - https://www.meetup.com/Cloud-Native-User-Group-Taiwan/
+      - name: DevOps Taiwan Meetup Group
+        summary: Speaker
+        location: Taipei, Taiwan
+        start_date: '2019-02'
+        end_date: present
+        highlights:
+          - Provided session talks in Jenkins and Jenkins X.
+          - Provided session talks in Terraform.
+          - https://devopstw.club/
+    Honors & Awards:
+      - name: Microsoft Most Valuable Professional
+        summary: International
+        location: Global
+        start_date: '2020'
+        end_date: present
+        highlights:
+          - https://mvp.microsoft.com/zh-tw/PublicProfile/5003985
+      - name: High Distinction Award
+        summary: Domestic · 2019 IThome IThelp Ironman Challenge
+        location: Taipei, Taiwan
+        date: '2019'
+    Projects:
+      - name: '[2022 IThelp Ironman Challenge](https://ithelp.ithome.com.tw/users/20120327/ironman/5703)'
+        summary: Writer
+        start_date: '2022-09-16'
+        end_date: '2022-09-25'
+        highlights:
+          - Terraform IaC Best Practice on AWS Cloud
+          - Focused on multi-account architecture IaC on AWS.
+      - name: '[2021 IThelp Ironman Challenge](https://ithelp.ithome.com.tw/users/20120327/ironman/4057)'
+        summary: Writer
+        start_date: '2021-09-16'
+        end_date: '2021-10-15'
+        highlights:
+          - Terraform Workshop - Infrastructure as Code for Public Cloud
+          - Focused on IaC on Azure Cloud with step-by-step guide.
+      - name: '[2020 IThelp Ironman Challenge](https://ithelp.ithome.com.tw/users/20120327/ironman/3248)'
+        summary: Writer
+        start_date: '2020-09-16'
+        end_date: '2020-10-15'
+        highlights:
+          - Kubernetes x DevOps x Spec
+          - Focused on DevOps on Kubernetes issues with real-world use cases.
+      - name: '[2019 IThelp Ironman Challenge](https://ithelp.ithome.com.tw/users/20120327/ironman/2444)'
+        summary: Writer
+        start_date: '2019-09-16'
+        end_date: '2019-10-15'
+        highlights:
+          - Produced 30 technical articles in 30 days.
+          - Focused on DevOps on Kubernetes with step-by-step guide.
+      - name: '[Scouter, Detect GitHub contribution by your face](https://github.com/chechiachang/scouter)'
+        summary: Owner & Main Developer
+        start_date: '2018-01'
+        end_date: '2018-08'
+        highlights:
+          - An iOS app to recognize user by video streaming and get user’s GitHub contribution status.
+          - Built with composed services including Flask API server, data mining, face detection feature encodings, Unity & Swift iOS app.
+      - name: '[AI Platform & Kubernetes Installer](https://github.com/linkernetworks/vortex-installer)'
+        summary: Main Developer
+        start_date: '2017-09'
+        end_date: '2018-08'
+        highlights:
+          - An Ansible playbook & Bash scripts to deploy Kubernetes cluster & AI platform services.
+          - Able to deploy Kubernetes cluster to GCEs, AWS EC2s, Azure VMs, and on-premise servers.
+          - Able to deploy storage systems like GlusterFS to cluster.
+      - name: Product License Activator & Manager
+        summary: Proprietary · Owner & Main Developer
+        start_date: '2018-03'
+        end_date: '2018-08'
+        highlights:
+          - A client and server package to enforce license activation mechanism on other products.
+      - name: '[Trivial contributor to open source projects](https://github.com/chechiachang)'
+        summary: Trivial Contributor
+        start_date: '2018-01'
+        end_date: present
+        highlights:
+          - Enjoy reporting issues, contributing docs and fixing typos. Sometimes contribute a tiny little function.
+          - https://github.com/kubernetes/kubernetes/pull/57508
+          - https://github.com/tektoncd/pipeline/pull/2674
+          - https://github.com/GoogleContainerTools/kpt/issues/693
+design:
+  theme: classic
+settings:
+  current_date: '2023-02-13'

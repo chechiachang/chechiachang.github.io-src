@@ -1,0 +1,10 @@
+{{- $value := string . -}}
+{{- $label := $value -}}
+{{- if eq $value "present" -}}
+  {{- $label = "Present" -}}
+{{- else if findRE `^\d{4}-\d{2}$` $value -}}
+  {{- $label = time.Format "Jan 2006" (printf "%s-01" $value) -}}
+{{- else if findRE `^\d{4}-\d{2}-\d{2}$` $value -}}
+  {{- $label = time.Format "Jan 2, 2006" $value -}}
+{{- end -}}
+{{- return $label -}}

@@ -206,6 +206,9 @@ languages:
         - name: Posts
           url: '#posts'
           weight: 30
+        - name: Resume
+          url: /resume/
+          weight: 40
         #- name: Projects
         #  url: '#projects'
         #  weight: 40
