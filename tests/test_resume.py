@@ -6,8 +6,8 @@ from scripts.render_resume import duration_label, employment_months, refresh_exp
 
 class ResumeExperienceTests(unittest.TestCase):
     def test_closed_role_includes_end_month(self):
-        role = {"company": "A", "start_date": "2020-05", "end_date": "2020-08"}
-        self.assertEqual(len(employment_months(role, date(2026, 12, 3))), 4)
+        role = {"company": "A", "start_date": "2020-05", "end_date": "2020-09"}
+        self.assertEqual(len(employment_months(role, date(2026, 12, 3))), 5)
 
     def test_present_excludes_partial_current_month(self):
         role = {"company": "A", "start_date": "2020-09", "end_date": "present"}
@@ -25,6 +25,22 @@ class ResumeExperienceTests(unittest.TestCase):
             }}, "settings": {},
         }
         self.assertEqual(refresh_experience(document, date(2021, 1, 15)), (11, 6))
+
+    def test_career_break_and_blogging_do_not_inflate_experience(self):
+        document = {
+            "cv": {"sections": {
+                "Work Experience": [
+                    {"company": "A", "position": "DevOps Engineer", "start_date": "2020-05", "end_date": "2020-09"},
+                    {"company": "B", "position": "Site Reliability Engineer", "start_date": "2020-09", "end_date": "present"},
+                ],
+                "Career Break & Independent Work": [
+                    {"name": "Career Break", "start_date": "2019-12", "end_date": "2020-05"},
+                    {"name": "Technical Blogger", "date": "2017 – May 2020"},
+                ],
+                "Summary": ["0+ years of professional engineering experience, including 0+ years in DevOps/SRE."],
+            }}, "settings": {},
+        }
+        self.assertEqual(refresh_experience(document, date(2021, 1, 15)), (8, 8))
 
     def test_current_month_and_invalid_dates(self):
         role = {"company": "A", "start_date": "2026-12", "end_date": "present"}

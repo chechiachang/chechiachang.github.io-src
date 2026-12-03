@@ -12,7 +12,7 @@
   <li><a href="{{ printf (index $networks .network) .username }}">{{ .network }}: {{ .username }}</a></li>
   {{- end }}
 </ul>
-{{- range slice "Summary" "Skills" "Work Experience" "Conference" "Education" "Community Activity" "Honors & Awards" "Projects" -}}
+{{- range slice "Summary" "Skills" "Work Experience" "Career Break & Independent Work" "Talks & Workshops" "Education" "Community" "Honors & Awards" "Projects" -}}
   {{- $section := . -}}
   {{- with index $cv.sections $section }}
 <section>
@@ -24,6 +24,7 @@
         {{- else }}
   <h3>{{ or .company .institution .name | markdownify }}</h3>
         {{- with .position }}<p>{{ . }}</p>{{ end -}}
+        {{- with .degree }}<p>{{ . }}</p>{{ end -}}
         {{- with .area }}<p>{{ . }}</p>{{ end -}}
         {{- with .location }}<p>{{ . }}</p>{{ end -}}
         {{- if .date }}

@@ -64,6 +64,7 @@ def refresh_experience(document, as_of):
 
 
 def main():
+    from io import StringIO
     from ruamel.yaml import YAML
     import typst
     from rendercv.cli.app import app
@@ -77,11 +78,16 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     yaml = YAML()
     yaml.preserve_quotes = True
-    yaml.width = 4096
+    yaml.width = 100
     yaml.indent(mapping=2, sequence=4, offset=2)
     document = yaml.load(source)
     total, devops = refresh_experience(document, args.date)
-    yaml.dump(document, source)
+    buffer = StringIO()
+    yaml.dump(document, buffer)
+    formatted = "\n".join(line.rstrip() for line in buffer.getvalue().splitlines()) + "\n"
+    if yaml.load(formatted) != document:
+        raise ValueError("Formatting changed resume content")
+    source.write_text(formatted, encoding="utf-8")
     print(f"Engineering: {duration_label(total)}; DevOps/SRE: {duration_label(devops)}")
 
     # Keep all renderer temporary files and downloaded Typst packages repo-local.
