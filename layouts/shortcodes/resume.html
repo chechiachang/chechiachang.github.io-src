@@ -12,13 +12,16 @@
   <li><a href="{{ printf (index $networks .network) .username }}">{{ .network }}: {{ .username }}</a></li>
   {{- end }}
 </ul>
-{{- range slice "Summary" "Work Experience" "Conference" "Education" "Community Activity" "Honors & Awards" "Projects" -}}
+{{- range slice "Summary" "Skills" "Work Experience" "Conference" "Education" "Community Activity" "Honors & Awards" "Projects" -}}
   {{- $section := . -}}
   {{- with index $cv.sections $section }}
 <section>
   <h2 id="{{ anchorize $section }}">{{ $section }}</h2>
     {{- range . -}}
       {{- if reflect.IsMap . }}
+        {{- if .label }}
+  <p><strong>{{ .label }}:</strong> {{ .details | markdownify }}</p>
+        {{- else }}
   <h3>{{ or .company .institution .name | markdownify }}</h3>
         {{- with .position }}<p>{{ . }}</p>{{ end -}}
         {{- with .area }}<p>{{ . }}</p>{{ end -}}
@@ -33,6 +36,7 @@
   <ul>
           {{- range . }}<li>{{ . | markdownify }}</li>{{ end }}
   </ul>
+        {{- end -}}
         {{- end -}}
       {{- else }}
   <p>{{ . | markdownify }}</p>

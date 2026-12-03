@@ -23,9 +23,8 @@ dev:
 
 .PHONY: resume
 resume:
-	mkdir -p tmp/resume static/resume
-	uvx --python 3.13 --from 'rendercv[full]==2.8' rendercv render data/resume/cv.yaml --output-folder ../../tmp/resume --dont-generate-markdown --dont-generate-png
-	cp tmp/resume/Che_Chia_Chang_CV.pdf static/resume/Che_Chia_Chang_CV.pdf
+	mkdir -p tmp
+	UV_CACHE_DIR="$(CURDIR)/tmp/uv-cache" TMPDIR="$(CURDIR)/tmp" uv run --no-project --python 3.13 --with 'rendercv[full]==2.8' python scripts/render_resume.py
 
 prod:
 	git restore docs

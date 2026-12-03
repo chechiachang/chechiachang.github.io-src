@@ -6,7 +6,8 @@ Source Code of My Github Page
 ### Resume
 
 Edit `data/resume/cv.yaml`; `/resume/` reads it directly.
-Run `make resume` (requires `uv`) to update the downloadable PDF.
+Run `make resume` (requires `uv`) to refresh experience counts, tenure, and the PDF.
+Closed roles include their end month; current-month time is excluded. Totals exclude overlaps and gaps.
 
 ### hugo
 

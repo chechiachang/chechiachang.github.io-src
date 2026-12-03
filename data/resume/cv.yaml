@@ -1,8 +1,10 @@
 # Converted from Che_Chia_Chang_CV.pdf, dated February 13, 2023.
-# "present" reflects the source PDF; no career details have been updated.
+# Enriched from published content/posts and content/slides; raw sources unchanged.
+# Employment dates are preserved; open roles remain ongoing as recorded.
+# make resume refreshes tenure, Summary experience counts, and the reference date.
 cv:
   name: Che Chia Chang
-  headline: DevOps · Back-End Developer
+  headline: Site Reliability Engineer · DevOps · AI Platform Engineering
   phone: '+886 963178175'
   email: chechiachang999@gmail.com
   website: https://chechia.net
@@ -10,18 +12,26 @@ cv:
     - network: GitHub
       username: chechiachang
     - network: LinkedIn
-      username: david-chang-92194a4a
+      username: che-chia-chang-92194a4a
   sections:
     Summary:
       - '“Live as if you were to die tomorrow. Learn as if you were to live forever”'
       - >-
-        9+ years DevOps experience in cloud infrastructure (Google Cloud Platform),
-        container, and Kubernetes development. 3+ years experience in Back-End
-        development with Java and Go. Vim lover. Enjoy automate all daily tasks
-        with pipelines and cronjob shell scripts. Spend most of time surveying
-        new technologies and interesting tools. Love doing public presentations.
-        Love writing technical blogs about Kubernetes and DevOps. Check
-        https://chechia.net/ for my latest activities. Co-organize Golang Taipei Meetup.
+        11 years 7 months of professional engineering experience, including 9 years 2 months in DevOps/SRE. Specializing in AWS and Google Cloud infrastructure, Kubernetes, Terraform, GitOps, and HashiCorp Vault, with a Java and Go Back-End development background. Microsoft Most Valuable Professional since 2020 and Golang Taipei Meetup co-organizer. Speaker and workshop instructor on cloud cost optimization, Kubernetes operations, RAG, MCP, LLM observability and evaluation, AI governance, and spec-driven development. I automate repetitive work, share practical engineering lessons, and publish technical content at https://chechia.net/.
+    # Sources: existing employment entries and published 2024-2026 talks/workshops.
+    Skills:
+      - label: Cloud & Kubernetes
+        details: AWS, Google Cloud, Docker, Kubernetes, etcd, cluster upgrades, autoscaling, cloud cost optimization.
+      - label: Infrastructure & Delivery
+        details: Terraform, Helm, Argo CD, Jenkins, GitHub Actions, Tekton, Atlantis, GitOps, CI/CD automation.
+      - label: Security & Secrets
+        details: HashiCorp Vault, dynamic database credentials, AWS IAM, Kubernetes Service Accounts, auditing.
+      - label: AI Engineering
+        details: RAG, OpenAI, LangChain, Qdrant, MCP, AI Agents, Spec-kit, spec-driven development, AI Gateway governance.
+      - label: Observability & Evaluation
+        details: Langfuse, LLM tracing, datasets, evaluation, regression testing, decision gates, Prometheus, Grafana.
+      - label: Back-End & Data
+        details: Java, Go, Bash, Ansible, RESTful APIs, MySQL, PostgreSQL, Redis, InfluxDB, RabbitMQ, AWS SQS.
     Work Experience:
       - company: Maicoin
         position: Senior Site Reliability Engineer
@@ -39,6 +49,7 @@ cv:
           - Managed AWS infrastructure with Terraform. Migrated 99+ percent of existing infrastructure to IaC-managed. Upgraded core Terraform version from 0.12.x to latest 1.2.x.
           - Introduced Terraform automation to accelerate IaC workflow with tools like Atlantis, Gruntwork Pipeline, and Jenkins Pipeline.
           - Maintained queuing service with RabbitMQ, AWS SQS.
+        summary: 'Tenure: 6 years 3 months.'
       - company: Silkrode
         position: Senior DevOps Engineer
         location: Taipei, Taiwan
@@ -49,6 +60,7 @@ cv:
           - Introduced Tekton CD (a Kubernetes-native pipeline) as pipeline engine to automate CI/CD tasks and daily routines.
           - Introduced Consul to manage/monitoring network services including infra-cluster, inter-cluster, inter-VPC, and inter-regional networks.
           - Introduced Vault to manage sensitive data. Removed secrets from source code, environment variables, or unsafe configuration files.
+        summary: 'Tenure: 4 months.'
       - company: MachiX/Mithril
         position: DevOps Engineer/Engineering Lead
         location: Taipei, Taiwan
@@ -61,6 +73,7 @@ cv:
           - Developed CI configurations for CI engines including Travis CI, Jenkins, and CircleCI.
           - Maintained services on Google Cloud Platform including GCE, GKE, SQL, BigQuery.
           - Maintained utility services to communicate with multiple blockchain nets.
+        summary: 'Tenure: 1 year 3 months.'
       - company: Linkernetworks
         position: Back-End Engineer/DevOps Engineer
         location: Taipei, Taiwan
@@ -73,6 +86,7 @@ cv:
           - Developed CI/CD pipeline to deliver app to Kubernetes cluster using tools Jenkins/Travis CI.
           - Developed installer to deploy Kubernetes clusters to GCP, AWS, Azure with Bash scripts and Ansible playbook.
           - Provided multiple storage systems (GlusterFS, GCP Persistent Disk, host disk…) to serve as volumes on Kubernetes cluster.
+        summary: 'Tenure: 1 year 4 months.'
       - company: Logic Solutions, Inc
         position: Back-End Engineer/Team Lead
         location: Taipei, Taiwan
@@ -86,6 +100,7 @@ cv:
           - Managed AWS platform with EC2, RDS resources integration.
           - Introduced CI process with Jenkins; automated deployment process and pipeline to deliver to servers.
           - Enhanced API integration test with Postman and Newman, integrated with Jenkins to monitor test coverage and software stability.
+        summary: 'Tenure: 1 year 8 months.'
       - company: Kingsbeam System Tech, Ltd
         position: Back-End Engineer
         location: New Taipei City, Taiwan
@@ -94,7 +109,121 @@ cv:
         highlights:
           - Involved in JSP web applications for IoT hardware integration.
           - Implemented overall Android application logic and wrote API server for community service, along with lead engineer who designed bidding protocol on raw socket and implemented API server for bidding.
+        summary: 'Tenure: 10 months.'
     Conference:
+# content/posts/2026-10-29-peday-ai-real-case/index.md
+      - name: '[Platform Engineering Day 2026](https://chechia.net/posts/2026-10-29-peday-ai-real-case/)'
+        date: '2026-10-29'
+        summary: Speaker — Practical AI Adoption in Platform Engineering
+        highlights:
+          - Shared engineering cases for workflow automation, cross-system integration, and bounded AI Agents, including permissions, observability, and operational trade-offs.
+# content/posts/2026-10-15-hwdc-ai-gateway/index.md; content/posts/2026-10-15-hwdc-ai-o11y/index.md
+      - name: Hello World Dev Conf 2026
+        date: '2026-10-15'
+        summary: Speaker — AI Governance and Observability
+        highlights:
+          - '[AI Gateway: The First Step in AI Governance](https://chechia.net/posts/2026-10-15-hwdc-ai-gateway/) — model access, routing, permissions, cost controls, and tracing.'
+          - '[AI Observability: From Data-Driven Decisions to Technology Selection](https://chechia.net/posts/2026-10-15-hwdc-ai-o11y/) — evaluation, datasets, regression, and decision gates.'
+# content/posts/2026-08-08-coscup-llm-o11y/index.md
+      - name: '[COSCUP 2026](https://chechia.net/posts/2026-08-08-coscup-llm-o11y/)'
+        date: '2026-08-09'
+        summary: Speaker — Observing and Evaluating LLM Coding Agents
+        highlights:
+          - Examined coding-agent behavior and built evaluation, dataset, regression, and decision-gate workflows for model and framework upgrades.
+# content/posts/2026-07-01-{langfuse-ai-ent,ws-langfuse-ai-ent,ws-speckit-ai-ent}/index.md
+      - name: AI Enterprise 2026
+        date: '2026-07-02'
+        summary: Speaker & Workshop Instructor
+        highlights:
+          - '[LLM Observability to Decision Systems](https://chechia.net/posts/2026-07-01-langfuse-ai-ent/) — Langfuse tracing, quality, latency, and cost analysis.'
+          - '[LLM Observability Workshop](https://chechia.net/posts/2026-07-01-ws-langfuse-ai-ent/) — hands-on evaluation, datasets, regression, and decision gates.'
+          - '[Spec-driven Development with Spec-kit](https://chechia.net/posts/2026-07-01-ws-speckit-ai-ent/) — hands-on specifications, implementation, and verification.'
+# content/posts/2026-07-01-speckit-cloud-summit/index.md
+      - name: '[Cloud Summit 2026](https://chechia.net/posts/2026-07-01-speckit-cloud-summit/)'
+        date: '2026-07-01'
+        summary: Speaker — When Not to Vibe, from Vibe Coding to Spec-driven AI Engineering
+        highlights:
+          - Explained when to replace conversational coding with specifications, acceptance criteria, and verifiable engineering workflows.
+# content/posts/2026-06-25-speckit-devops/index.md
+      - name: '[DevOpsDay 2026](https://chechia.net/posts/2026-06-25-speckit-devops/)'
+        date: '2026-06-26'
+        summary: Speaker — Spec-driven AI-Enhanced DevOps
+        highlights:
+          - Used Spec-kit to turn SOPs and runbooks into executable specifications with verification and feedback loops.
+# content/posts/2025-10-22-k8s-summit/index.md; content/posts/2025-10-23-k8s-summit/index.md
+      - name: Kubernetes Summit 2025
+        date: Oct. 22–23, 2025
+        summary: Speaker & Workshop Instructor
+        highlights:
+          - '[Get Started with etcd & Kubernetes](https://chechia.net/posts/2025-10-22-k8s-summit/) — two hands-on sessions on etcd and Kubernetes control-plane components.'
+          - '[RAG + K8sGPT](https://chechia.net/posts/2025-10-23-k8s-summit/) — retrieval-enhanced Kubernetes diagnosis and troubleshooting.'
+# content/posts/2025-10-15-hwdc-rag/index.md
+      - name: '[Hello World Dev Conf 2025](https://chechia.net/posts/2025-10-15-hwdc-rag/)'
+        date: '2025-10-15'
+        summary: Workshop Instructor — Enterprise RAG, from Embeddings to Evaluation
+        highlights:
+          - Built enterprise knowledge-base workflows with OpenAI, LangChain, and Qdrant, covering document retrieval and evaluation.
+# content/posts/2025-08-09-coscup/index.md
+      - name: '[COSCUP 2025](https://chechia.net/posts/2025-08-09-coscup/)'
+        date: '2025-08-09'
+        summary: Speaker — Model Context Protocol and AI Agent Protocol
+        highlights:
+          - Introduced MCP architecture, tool integration, and Agent Server workflows with shared context and multi-model collaboration.
+# content/posts/2025-07-02-cloud-summit/index.md
+      - name: '[Cloud Summit 2025](https://chechia.net/posts/2025-07-02-cloud-summit/)'
+        date: '2025-07-03'
+        summary: Speaker — Conversational Enterprise Knowledge Bases with RAG
+        highlights:
+          - Presented document parsing, embeddings, vector retrieval, and AI question-answering architectures for internal knowledge.
+# content/posts/2025-06-06-devops-rag-internal-ai/index.md
+      - name: '[DevOpsDay 2025](https://chechia.net/posts/2025-06-06-devops-rag-internal-ai/)'
+        date: '2025-06-05'
+        summary: Workshop Instructor — Building Enterprise AI Knowledge Bases with RAG
+        highlights:
+          - Taught hands-on RAG implementation with OpenAI, LangChain, and Qdrant for internal documentation and knowledge sharing.
+# content/posts/2024-10-23-k8s-summit/index.md; content/posts/2024-10-24-k8s-summit/index.md
+      - name: Kubernetes Summit 2024
+        date: Oct. 23–24, 2024
+        summary: Speaker & Workshop Instructor
+        highlights:
+          - '[Upgrade a VM-Based Cluster](https://chechia.net/posts/2024-10-23-k8s-summit/) — planning, upgrading, and validating etcd, control-plane components, and nodes.'
+          - '[Get Started with etcd & Kubernetes](https://chechia.net/posts/2024-10-24-k8s-summit/) — two hands-on sessions on etcd and a minimal Kubernetes control plane.'
+# content/posts/2024-08-28-hashicorp-vault-database/index.md
+      - name: '[HashiCorp Vault Database Credentials Webinar](https://chechia.net/posts/2024-08-28-hashicorp-vault-database/)'
+        date: '2024-08-28'
+        summary: Speaker — Managing Database Credentials with HashiCorp Vault
+        highlights:
+          - Demonstrated dynamic database credentials, AWS IAM and Kubernetes authentication, Terraform configuration, monitoring, and audit logs.
+# content/posts/2024-07-03-cloud-summit/index.md
+      - name: '[Cloud Summit 2024](https://chechia.net/posts/2024-07-03-cloud-summit/)'
+        date: '2024-07-03'
+        summary: Speaker — Cloud Infrastructure Saving Engineering
+        highlights:
+          - Shared AWS and Kubernetes cost optimization practices, including Spot Instances, HPA/VPA, savings plans, and team cost awareness.
+# content/posts/2024-04-26-sre-conference/index.md
+      - name: '[SRE Conference 2024](https://chechia.net/posts/2024-04-26-sre-conference/)'
+        date: '2024-04-26'
+        summary: Speaker — Cloud Infrastructure Saving Engineering
+        highlights:
+          - Presented infrastructure cost analysis, resource right-sizing, automation, and sustainable cost-management workflows.
+# content/posts/2023-10-25-k8s-summit/index.md
+      - name: '[Kubernetes Summit 2023](https://chechia.net/posts/2023-10-25-k8s-summit/)'
+        date: '2023-10-25'
+        summary: Speaker — Resource as Code for Kubernetes, Stop kubectl apply
+        highlights:
+          - Managed Kubernetes resources through version control, Argo CD, and Secret Operators to reduce manual errors and administration overhead.
+# content/posts/2023-09-26-devopsday/index.md
+      - name: '[DevOpsDay 2023](https://chechia.net/posts/2023-09-26-devopsday/)'
+        date: '2023-09-26'
+        summary: Speaker — Practical Self-Hosted HashiCorp Vault
+        highlights:
+          - Shared Vault adoption lessons, Terraform-based configuration, naming conventions, upgrades, and maintenance practices.
+# content/posts/2023-05-10-hashicorp-vault-intro/index.md
+      - name: '[HashiCorp Vault on AWS & Kubernetes](https://chechia.net/posts/2023-05-10-hashicorp-vault-intro/)'
+        date: '2023-05-10'
+        summary: Speaker — Secrets Management across Cloud and On-Premises Environments
+        highlights:
+          - Introduced Vault with practical examples for AWS and local Kubernetes applications.
       - name: IThome DevOpsDay 2022
         summary: Presenter for “Introducing Policy as Code for Terraform”
         location: Taipei New Horizon, Taipei, Taiwan
@@ -204,12 +333,18 @@ cv:
         start_date: '2020'
         end_date: present
         highlights:
-          - https://mvp.microsoft.com/zh-tw/PublicProfile/5003985
+          - https://mvp.microsoft.com/zh-TW/MVP/profile/e407d0b9-5c01-eb11-a815-000d3a8ccaf5
       - name: High Distinction Award
         summary: Domestic · 2019 IThome IThelp Ironman Challenge
         location: Taipei, Taiwan
         date: '2019'
     Projects:
+      - name: '[HashiCorp Vault Workshop Series](https://chechia.net/posts/2023-09-12-vault-workshop-introduction/)'
+        summary: Technical Author
+        start_date: '2023-09'
+        end_date: '2023-10'
+        highlights:
+          - Published hands-on guides covering secrets engines, authentication, AppRole, policies, Docker and Kubernetes deployment, high availability, and integrated storage.
       - name: '[2022 IThelp Ironman Challenge](https://ithelp.ithome.com.tw/users/20120327/ironman/5703)'
         summary: Writer
         start_date: '2022-09-16'
@@ -270,5 +405,7 @@ cv:
           - https://github.com/GoogleContainerTools/kpt/issues/693
 design:
   theme: classic
+  sections:
+    show_time_spans_in: []
 settings:
-  current_date: '2023-02-13'
+  current_date: '2026-12-03'
