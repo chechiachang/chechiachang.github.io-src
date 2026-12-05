@@ -2953,5 +2953,12 @@ signed by A&lt;/p&gt;</description>
 &lt;h2 id=&#34;slide-5&#34;&gt;Slide 5&lt;/h2&gt;
 &lt;p&gt;這張圖是安裝 Spec-kit CLI 成功後的畫面，請對照一下你的終端輸出，確認沒有權限或 PATH 問題，因為後面 &lt;code&gt;/speckit.*&lt;/code&gt; 流程會直接依賴這一步。&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Resume</title>
+      <link>https://chechia.net/resume/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://chechia.net/resume/</guid>
+      <description>Che Chia Chang&amp;#39;s experience, talks, education, and projects.</description>
+    </item>
   </channel>
 </rss>
