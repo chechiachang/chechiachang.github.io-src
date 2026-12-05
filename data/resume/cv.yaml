@@ -18,7 +18,9 @@ cv:
       - >-
         11 years 7 months of professional engineering experience, including 9 years 2 months in DevOps/SRE.
         Specializing in AWS and Google Cloud infrastructure, Kubernetes, Terraform, GitOps, and HashiCorp
-        Vault, with a Java and Go backend development background.
+        Vault, with a Java and Go backend development background. Lead cross-team platform initiatives
+        spanning cloud infrastructure, delivery automation, secrets management, and AI governance, with
+        measurable improvements in operational efficiency and resource usage.
       - >-
         [Microsoft Most Valuable Professional (MVP)](https://mvp.microsoft.com/en-US/mvp/profile/e407d0b9-5c01-eb11-a815-000d3a8ccaf5)
         since 2020. Active conference and meetup speaker with more than 30 presentations and workshops
@@ -62,17 +64,17 @@ cv:
             Own AWS infrastructure and Terraform/Atlantis delivery workflows; built EKS staging foundations
             integrating Karpenter, VPC CNI network policies, and Argo CD.
           - >-
-            Semi-automated HashiCorp Vault upgrades with Bash scripts and standardized runbooks, reducing
-            upgrade operation time from hours to minutes.
+            Delivered a shared AI Gateway adopted by four teams, integrating SAML authentication, per-user
+            quotas, Azure OpenAI and Amazon Bedrock access, and MCP integrations.
           - >-
             Developed Go-based automation for blockchain node rotation, snapshot restoration, and releases;
             standardized cross-team operations with runbooks and a shared release workflow.
           - >-
-            Delivered a shared AI Gateway adopted by four teams, integrating SAML authentication, per-user
-            quotas, Azure OpenAI and Amazon Bedrock access, and MCP integrations.
+            Automated key steps in HashiCorp Vault upgrades with Bash scripts and standardized runbooks,
+            reducing upgrade operation time from hours to minutes.
           - >-
             Integrated Amazon ECR vulnerability scanning into Jenkins release pipelines, covering more
-            than 80% of company-maintained container images.
+            than 80% of company-maintained container images in 2024.
           - >-
             Led SRE audit readiness, automating account inventories and evidence collection across AWS,
             Azure, and GCP.
@@ -113,9 +115,8 @@ cv:
             resilience, and cost; reduced infrastructure costs by 50%.
           - Managed Google Cloud services, including Compute Engine, GKE, Cloud SQL, and BigQuery.
           - >-
-            Built fully automated CI/CD pipelines from source code through testing, builds, and production
-            deployment.
-          - Developed CI configurations for Travis CI, Jenkins, and CircleCI.
+            Built automated CI/CD pipelines for testing, builds, and production deployment using Travis
+            CI, Jenkins, and CircleCI.
           - Coordinated engineering work with product, marketing, customer-facing teams, and other
             stakeholders.
           - Maintained utility services for communication with multiple blockchain networks.
@@ -129,12 +130,13 @@ cv:
           - >-
             Developed Kubernetes installers for Google Cloud, AWS, and Azure using Bash scripts and Ansible
             playbooks.
-          - Integrated Kubernetes features to improve cluster management.
           - Built CI/CD pipelines to deploy applications to Kubernetes using Jenkins and Travis CI.
-          - Integrated GlusterFS, Google Cloud Persistent Disk, and host disks as Kubernetes storage
-            volumes.
-          - Developed RESTful API servers and integrated backend services.
-          - Developed distributed service components to accelerate machine learning workflows.
+          - >-
+            Improved Kubernetes cluster management and integrated GlusterFS, Google Cloud Persistent
+            Disk, and host disks as storage volumes.
+          - >-
+            Developed RESTful API servers, backend integrations, and distributed components to accelerate
+            machine learning workflows.
         summary: 'Tenure: 1 year 4 months.'
       - company: Logic Solutions, Inc.
         position: Java Team Lead
@@ -143,16 +145,13 @@ cv:
         end_date: '2017-06'
         highlights:
           - Led a five-person team developing a Spring-based Java enterprise solution.
-          - Designed API interfaces and database architecture using MySQL, SQL Server, and Amazon
-            RDS.
-          - Introduced Jenkins CI and automated server deployment pipelines.
-          - Managed AWS resources, including EC2 and RDS integrations.
           - >-
-            Analyzed requirements from US-based product owners and designed service modules spanning database
-            schemas, object mapping, service layers, and RESTful APIs.
-          - Integrated Postman and Newman API tests with Jenkins to track test coverage and software
+            Designed APIs, service modules, and database architecture using MySQL, SQL Server, and Amazon
+            RDS for US-based product owners.
+          - Introduced Jenkins CI and automated deployments; managed AWS EC2 and RDS resources.
+          - >-
+            Integrated Postman and Newman API tests with Jenkins to monitor test coverage and software
             stability.
-          - Coordinated staffing and platform resources across global offices.
         summary: 'Tenure: 1 year 8 months.'
       - company: Kingsbeam
         position: Junior Java Developer
@@ -163,8 +162,7 @@ cv:
           - Developed JSP web applications for IoT hardware integration.
           - Designed and maintained MySQL databases.
           - >-
-            Implemented Android application logic and community-service APIs alongside a lead engineer
-            responsible for the raw-socket bidding protocol and bidding API server.
+            Implemented Android application logic and community-service APIs.
         summary: 'Tenure: 10 months.'
     # LinkedIn dates as supplied. Excluded from engineering tenure; Blogger start month is unspecified.
     Talks & Workshops:
@@ -467,7 +465,7 @@ cv:
     Education:
       # Source: user-pasted LinkedIn Education; user confirmed degrees were not completed.
       - institution: National Taiwan University
-        area: Department of Mechanical Engineering (Undergraduate studies — no degree awarded)
+        area: Undergraduate studies in Mechanical Engineering — no degree awarded
         start_date: 2011
         end_date: 2014
         highlights:
@@ -475,7 +473,7 @@ cv:
           - >-
             Served on the Student Society Guidance Committee and managed campus societies.
       - institution: National Taiwan University
-        area: Department of Life Science (Undergraduate studies — no degree awarded)
+        area: Undergraduate studies in Life Science — no degree awarded
         start_date: 2006
         end_date: 2009
     Community:
@@ -503,7 +501,7 @@ cv:
       - name: '[iThome Ironman Challenge](https://ithelp.ithome.com.tw/users/20120327)'
         highlights:
           - >-
-            Merit Award (優選), 11th edition (2020) — [2019 DevOps & Kubernetes series](https://ithelp.ithome.com.tw/users/20120327/ironman/2444).
+            Merit Award (優選), 11th edition, awarded in 2020 — [2019 DevOps & Kubernetes series](https://ithelp.ithome.com.tw/users/20120327/ironman/2444).
           - >-
             Honorable Mention (佳作), 12th edition — [2020 Kubernetes × DevOps × Spec series](https://ithelp.ithome.com.tw/users/20120327/ironman/3248).
           - >-
