@@ -9,7 +9,6 @@ buildDrafts: false
 buildFuture: false
 buildExpired: false
 enableEmoji: true
-pygmentsUseClasses: true
 mainsections: ["posts", "papermod"]
 
 minify:
@@ -136,7 +135,6 @@ params:
     keys: ["title", "permalink", "summary", "content"]
 
 # Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
-pygmentsUseClasses: true
 markup:
   goldmark:
     renderer:
@@ -192,7 +190,7 @@ outputFormats:
 # language
 languages:
   en:
-    languageName: ":uk:"
+    label: ":uk:"
     weight: 1
     taxonomies:
       categories: "categories"

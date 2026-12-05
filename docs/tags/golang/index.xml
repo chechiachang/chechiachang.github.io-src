@@ -9,7 +9,7 @@
       <url>https://chechia.net/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
       <link>https://chechia.net/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
-    <generator>Hugo -- 0.147.7</generator>
+    <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Mon, 16 Dec 2019 23:46:46 +0800</lastBuildDate>
     <atom:link href="https://chechia.net/tags/golang/index.xml" rel="self" type="application/rss+xml" />

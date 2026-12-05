@@ -18,23 +18,23 @@ post: title
 slides: title
 	hugo new --kind slides content/zh-hant/slides/$(DATE) $${TITLE}
 
-dev:
-	hugo server --disableFastRender --bind 0.0.0.0 --port 1313
+dev: prepare-content
+	hugo server --contentDir ./tmp/hugo-content --disableFastRender --bind 0.0.0.0 --port 1313
 
 .PHONY: resume
 resume:
 	mkdir -p tmp
 	UV_CACHE_DIR="$(CURDIR)/tmp/uv-cache" TMPDIR="$(CURDIR)/tmp" uv run --no-project --python 3.13 --with 'rendercv[full]==2.8' python scripts/render_resume.py
 
-prod:
+prod: prepare-content
 	git restore docs
-	hugo server --disableFastRender -e production --bind 0.0.0.0 --port 1313
+	hugo server --contentDir ./tmp/hugo-content --disableFastRender -e production --bind 0.0.0.0 --port 1313
 
 
 .PHONY: hugo publish
 
-hugo:
-	hugo
+hugo: prepare-content
+	hugo --contentDir ./tmp/hugo-content
 
 clean:
 	rm -rf docs/*
@@ -44,3 +44,7 @@ cname:
 
 publish: clean cname hugo
 	cd docs; git add . && git commit -m "Generate from src" && git push origin master
+
+.PHONY: prepare-content
+prepare-content:
+	python3 scripts/prepare_hugo_content.py

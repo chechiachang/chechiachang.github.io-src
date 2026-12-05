@@ -36,7 +36,7 @@ jobs:
         if: github.event.action != 'closed'
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.146.5'
+          hugo-version: '0.171.0'
           extended: true
 
       - name: Build (PR preview)
@@ -44,16 +44,18 @@ jobs:
         env:
           HUGO_ENVIRONMENT: development
         run: |
+          python3 scripts/prepare_hugo_content.py
           hugo \
             --gc \
+            --contentDir ./tmp/hugo-content \
             --minify \
             --baseURL "https://chechia.net/pr-preview/pr-${{ github.event.number }}/" \
-            --destination ./docs
+            --destination ./tmp/pr-preview-site
 
       - name: Deploy PR preview
         uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976
         with:
-          source-dir: ./docs/
+          source-dir: ./tmp/pr-preview-site/
           preview-branch: master
           umbrella-dir: docs/pr-preview
           pages-base-path: docs

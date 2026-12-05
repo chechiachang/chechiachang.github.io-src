@@ -10,12 +10,10 @@ Run `make resume` (requires `uv`) to refresh experience counts, tenure, and the 
 Closed roles include their end month; current-month time is excluded. Totals exclude overlaps and gaps.
 Historical talk rows use `layout: compact` and `compact_date: Mon YYYY`; original dates and full titles remain in YAML.
 
-### hugo
+### Hugo
 
-```
-hugo version
-hugo v0.147.7-189453612e4bedc4f27495a7b1145321c8d89807+extended darwin/arm64 BuildDate=2025-05-31T12:41:12Z VendorInfo=gohugoio
-```
+Use Hugo 0.171.0, matching CI. PaperMod requires Hugo >=0.158.0.
+Use `make hugo` / `make dev`; `make prepare-content` refreshes the build copy after raw content changes.
 
 ### PaperMod Theme for Hugo
 
