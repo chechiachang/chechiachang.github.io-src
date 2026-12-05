@@ -58,9 +58,8 @@ googleAnalytics = ""
 - Submit https://chechia.net/sitemap.xml to console
 - Wait for data processing
 
-### Generate Mermaid Image
+### Dependency updates
 
-```
-npm install @mermaid-js/mermaid-cli
-node node_modules/@mermaid-js/mermaid-cli/src/cli.js -i mermaid.md
-```
+Hugo builds without npm. Export occasional diagrams as SVG from [Mermaid Live](https://mermaid.live/).
+Dependabot groups workflow and theme updates. Keep security alerts enabled.
+Update Hugo versions together in `.github/workflows/`; verify the site and slides before publishing.

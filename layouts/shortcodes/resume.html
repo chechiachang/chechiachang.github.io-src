@@ -4,7 +4,6 @@
 <p>{{ $cv.headline }}</p>
 <p>Last updated: {{ partial "resume-date.html" $source.settings.current_date }}.</p>
 <ul>
-  <li><a href="tel:{{ replace $cv.phone " " "" }}">{{ $cv.phone }}</a></li>
   <li><a href="mailto:{{ $cv.email }}">{{ $cv.email }}</a></li>
   <li><a href="{{ $cv.website }}">{{ $cv.website }}</a></li>
   {{- $networks := dict "GitHub" "https://github.com/%s" "LinkedIn" "https://www.linkedin.com/in/%s" -}}
