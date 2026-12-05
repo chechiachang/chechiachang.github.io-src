@@ -15,7 +15,6 @@ cv:
     - network: LinkedIn
       username: che-chia-chang-92194a4a
   sections:
-    # Speaking count: at least 33 documented deliveries; see draft/resume/speaking-evidence.md.
     Summary:
       - >-
         11 years 7 months of professional engineering experience, including 9 years 2 months in DevOps/SRE.
@@ -482,11 +481,11 @@ cv:
         end_date: 2009
     Community:
       # Organizer period confirmed by user: 2018–2020. Supporting Meetup event pages linked below.
-      # Speaker since 2018; co-organizer only in 2018–2020. User-supplied Facebook group and verified Meetup event references.
+      # User-supplied Facebook group and Meetup event references.
       - name: '[Golang Taipei Meetup](https://www.facebook.com/groups/269001993248363)'
         summary: Organizer (2018–2020)
         start_date: 2018
-        end_date: present
+        end_date: 2020
         highlights:
           - Presented GitHub API integration in Go using the go-github library.
           - >-
