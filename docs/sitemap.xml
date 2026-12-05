@@ -8,9 +8,6 @@
     <loc>https://chechia.net/slides/</loc>
     <lastmod>2036-05-02T09:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://chechia.net/posts/</loc>
-    <lastmod>2026-10-29T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://chechia.net/categories/ai/</loc>
     <lastmod>2026-10-20T00:00:00+00:00</lastmod>
   </url><url>
@@ -39,6 +36,9 @@
     <lastmod>2026-10-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://chechia.net/tags/platform-engineering/</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://chechia.net/posts/</loc>
     <lastmod>2026-10-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://chechia.net/tags/</loc>

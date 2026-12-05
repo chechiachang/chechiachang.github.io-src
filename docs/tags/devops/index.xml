@@ -9,7 +9,7 @@
       <url>https://chechia.net/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
       <link>https://chechia.net/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
-    <generator>Hugo -- 0.147.7</generator>
+    <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Tue, 20 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://chechia.net/tags/devops/index.xml" rel="self" type="application/rss+xml" />
@@ -429,7 +429,28 @@ so that I can&lt;/p&gt;</description>
 &lt;p&gt;或是依照需求混搭，各個服務使用的各層套件是可以相容，例如&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;在 GKE 上不用 beat 可以用 fluentd&lt;/p&gt;</description>
+&lt;p&gt;在 GKE 上不用 beat 可以用 fluentd&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Prometheus -&amp;gt; Stackdriver&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ELK -&amp;gt; Stackdriver&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fluentd -&amp;gt; Prometheus
+&amp;hellip;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Sass vs cloud self-hosted vs on-premised&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Metrics: ELK vs Prometheus vs Stackdriver&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Logging: ELK vs Stackdriver&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Secure Elk Stack</title>

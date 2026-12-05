@@ -31,7 +31,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.146.5'
+          hugo-version: '0.171.0'
           extended: true
 
       - name: Build
@@ -39,8 +39,10 @@ jobs:
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
         run: |
+          python3 scripts/prepare_hugo_content.py
           hugo \
             --gc \
+            --contentDir ./tmp/hugo-content \
             --minify \
             --destination ./docs
 

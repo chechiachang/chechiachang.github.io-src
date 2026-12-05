@@ -9,6 +9,7 @@ on:
       - "hugo.yaml"
       - "go.mod"
       - "go.sum"
+      - "scripts/prepare_hugo_content.py"
       - ".github/workflows/test-slides.yml"
   push:
     branches: ["master"]
@@ -19,6 +20,7 @@ on:
       - "hugo.yaml"
       - "go.mod"
       - "go.sum"
+      - "scripts/prepare_hugo_content.py"
       - ".github/workflows/test-slides.yml"
   workflow_dispatch:
 
@@ -97,7 +99,6 @@ jobs:
           fi
 
   test-slides:
-    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -113,7 +114,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "0.146.5"
+          hugo-version: "0.171.0"
           extended: true
 
       - name: Validate Reveal frontmatter
@@ -136,10 +137,12 @@ jobs:
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
         run: |
+          python3 scripts/prepare_hugo_content.py
           rm -rf ./tmp/slides-test
           mkdir -p ./tmp/slides-test
           hugo \
             --gc \
+            --contentDir ./tmp/hugo-content \
             --minify \
             --panicOnWarning \
             --destination ./tmp/slides-test
