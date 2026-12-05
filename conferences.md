@@ -1,5 +1,7 @@
 # Conferences
 
+[Public speaking archive](https://chechia.net/speaking/)
+
 - [R-Ladies Taipei 2026/12](https://www.accupass.com/event/2611010234381865316314)
 - 2026 Platform Engineering Day
 - 2026 Hello World Dev Conf
