@@ -51,6 +51,9 @@ jobs:
             --minify \
             --baseURL "https://chechia.net/pr-preview/pr-${{ github.event.number }}/" \
             --destination ./tmp/pr-preview-site
+          python3 scripts/rewrite_preview_links.py \
+            --site-dir ./tmp/pr-preview-site \
+            --base-url "https://chechia.net/pr-preview/pr-${{ github.event.number }}/"
 
       - name: Deploy PR preview
         uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976
