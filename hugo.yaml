@@ -98,7 +98,7 @@ params:
     - name: facebook
       url: "https://www.facebook.com/engineer.from.scratch"
     - name: linkedin
-      url: "https://www.linkedin.com/in/che-chia-chang-92194a4a/"
+      url: "https://www.linkedin.com/in/chechia-chang/"
     - name: x
       url: "https://x.com/chechiachang"
 
