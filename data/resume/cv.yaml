@@ -13,8 +13,8 @@ cv:
       username: chechiachang
   custom_connections:
     - fontawesome_icon: linkedin
-      placeholder: che-chia-chang
-      url: https://www.linkedin.com/in/che-chia-chang-92194a4a/
+      placeholder: chechia-chang
+      url: https://www.linkedin.com/in/chechia-chang/
   sections:
     Summary:
       - >-
