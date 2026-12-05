@@ -6,9 +6,9 @@ Source Code of My Github Page
 ### Resume
 
 Edit `data/resume/cv.yaml`; `/resume/` reads it directly.
-Run `make resume` (requires `uv`) to refresh experience counts, tenure, and the PDF.
+Run `make resume` (requires `uv`) to refresh experience counts and the PDF.
 Closed roles include their end month; current-month time is excluded. Totals exclude overlaps and gaps.
-Historical talk rows use `layout: compact` and `compact_date: Mon YYYY`; original dates and full titles remain in YAML.
+Edit `content/speaking/index.md` for the full speaking archive; the resume keeps 2026 talks and links to it.
 
 ### Hugo
 

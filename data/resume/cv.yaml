@@ -2,7 +2,7 @@
 # Enriched from published content/posts and content/slides; raw sources unchanged.
 # Historical employment dates/titles reconciled with user-pasted LinkedIn Experience.
 # MaiCoin employment dates remain PDF-sourced; current title is user-confirmed and highlights use performance reviews.
-# make resume refreshes tenure, Summary experience counts, and the reference date.
+# make resume refreshes Summary experience counts and the reference date.
 cv:
   name: Che Chia Chang
   headline: Staff Site Reliability Engineer · DevOps & AI Engineering
@@ -11,8 +11,10 @@ cv:
   social_networks:
     - network: GitHub
       username: chechiachang
-    - network: LinkedIn
-      username: che-chia-chang-92194a4a
+  custom_connections:
+    - fontawesome_icon: linkedin
+      placeholder: che-chia-chang
+      url: https://www.linkedin.com/in/che-chia-chang-92194a4a/
   sections:
     Summary:
       - >-
@@ -31,32 +33,34 @@ cv:
     Skills:
       - label: Cloud & Kubernetes
         details: >-
-          AWS, Azure, Google Cloud, Kubernetes, Amazon EKS, Karpenter, etcd, Docker, autoscaling.
+          AWS, Azure, Google Cloud, Kubernetes, Amazon EKS, Karpenter, etcd, Docker.
       - label: Infrastructure & Delivery
         details: >-
-          Terraform, Atlantis, Helm, Argo CD, Jenkins, GitHub Actions, Ansible, GitOps, CI/CD automation.
+          Terraform, Atlantis, Helm, Argo CD, Jenkins, GitHub Actions, GitOps, CI/CD automation.
       - label: Security & Secrets
         details: >-
-          HashiCorp Vault, AWS IAM, SAML, dynamic database credentials, credential rotation, container
+          HashiCorp Vault, AWS IAM, SAML, dynamic database credentials, container
           vulnerability scanning.
-      - label: Observability & Data
+      - label: Observability
         details: >-
-          OpenSearch, Logstash, Prometheus, Grafana, MySQL, PostgreSQL, Redis, InfluxDB.
+          OpenSearch, Logstash, Prometheus, Grafana.
+      - label: Databases
+        details: >-
+          MySQL, PostgreSQL, Redis, InfluxDB.
       - label: Programming
         details: >-
           Go, Java, Bash.
-      - label: AI Platforms
+      - label: AI Gateway & Integration
         details: >-
-          AgentGateway, Azure OpenAI, Amazon Bedrock, MCP, Spec-kit, spec-driven development.
+          AgentGateway, Azure OpenAI, Amazon Bedrock, MCP.
       - label: Applied AI & Workshops
         details: >-
-          RAG, LangChain, Qdrant, Langfuse, LLM tracing and evaluation.
+          RAG, LangChain, Qdrant, Langfuse, LLM tracing and evaluation, Spec-kit.
     Work Experience:
       # MaiCoin: retained from the PDF; not present in the pasted LinkedIn section.
       # Employment dates retained; current Staff title confirmed by user. Highlights: 2023–2026 reviews.
       - company: MaiCoin
         position: Staff Site Reliability Engineer
-        location: Taipei, Taiwan
         start_date: '2020-09'
         end_date: present
         highlights:
@@ -87,26 +91,21 @@ cv:
           - >-
             Built a multi-region Amazon SES architecture that increased email throughput threefold and
             distributed delivery load across regions.
-        summary: 'Tenure: 6 years 3 months.'
-      - company: 思華科技有限公司 (Silkrode)
+      - company: Silkrode Inc.
         position: DevOps Engineer
-        location: Taipei, Taiwan
         start_date: '2020-05'
         end_date: '2020-09'
         highlights:
           - >-
-            Introduced Terraform to manage Google Cloud infrastructure, minimize manual operations, and
+            Managed Google Cloud infrastructure with Terraform to minimize manual operations and
             standardize infrastructure delivery.
           - >-
             Introduced HashiCorp Vault for sensitive data management; removed secrets from source code,
             environment variables, and unsafe configuration files.
-          - Introduced Tekton, a Kubernetes-native pipeline engine, to automate CI/CD and routine
-            tasks.
-          - Introduced Consul to manage and monitor services across clusters, VPCs, and regions.
-        summary: 'Tenure: 5 months.'
+          - Automated CI/CD and routine tasks using Tekton, a Kubernetes-native pipeline engine.
+          - Managed and monitored services across clusters, VPCs, and regions with Consul.
       - company: Machi X
         position: DevOps Engineer & Team Lead
-        location: Taipei, Taiwan
         start_date: '2018-10'
         end_date: '2019-12'
         highlights:
@@ -120,10 +119,8 @@ cv:
           - Coordinated engineering work with product, marketing, customer-facing teams, and other
             stakeholders.
           - Maintained utility services for communication with multiple blockchain networks.
-        summary: 'Tenure: 1 year 3 months.'
       - company: Linker Networks Inc.
         position: Backend Developer / DevOps / Kubernetes Administrator
-        location: Taipei, Taiwan
         start_date: '2017-06'
         end_date: '2018-09'
         highlights:
@@ -137,34 +134,21 @@ cv:
           - >-
             Developed RESTful API servers, backend integrations, and distributed components to accelerate
             machine learning workflows.
-        summary: 'Tenure: 1 year 4 months.'
       - company: Logic Solutions, Inc.
         position: Java Team Lead
-        location: Taipei, Taiwan
         start_date: '2015-11'
         end_date: '2017-06'
         highlights:
-          - Led a five-person team developing a Spring-based Java enterprise solution.
-          - >-
-            Designed APIs, service modules, and database architecture using MySQL, SQL Server, and Amazon
-            RDS for US-based product owners.
-          - Introduced Jenkins CI and automated deployments; managed AWS EC2 and RDS resources.
-          - >-
-            Integrated Postman and Newman API tests with Jenkins to monitor test coverage and software
-            stability.
-        summary: 'Tenure: 1 year 8 months.'
+          - Led a five-person Java/Spring team, designing APIs and databases and automating AWS
+            deployments with Jenkins.
       - company: Kingsbeam
         position: Junior Java Developer
-        location: New Taipei City, Taiwan
         start_date: '2015-01'
         end_date: '2015-10'
         highlights:
-          - Developed JSP web applications for IoT hardware integration.
-          - Designed and maintained MySQL databases.
           - >-
-            Implemented Android application logic and community-service APIs.
-        summary: 'Tenure: 10 months.'
-    # LinkedIn dates as supplied. Excluded from engineering tenure; Blogger start month is unspecified.
+            Developed Java/JSP applications for IoT integration; designed MySQL databases and implemented
+            Android application logic.
     Talks & Workshops:
       # Source: content/posts/2026-10-29-peday-ai-real-case/index.md
       - name: '[Platform Engineering Day 2026](https://chechia.net/posts/2026-10-29-peday-ai-real-case/)
@@ -184,9 +168,9 @@ cv:
         date: '2026-10-15'
         highlights:
           - >-
-            Model access, routing, permissions, cost controls, and tracing.
+            Explained AI Gateway model access, routing, permissions, cost controls, and tracing.
           - >-
-            Evaluation, datasets, regression, and decision gates.
+            Presented evaluation workflows using datasets, regression tests, and decision gates.
         event_title: '[Hello World Dev Conf 2026](https://hwdc.ithome.com.tw/2026/)'
         presentation_titles: 'AI Gateway: The First Step in AI Governance / AI Observability: From Data-Driven
           Decisions to Technology Selection'
@@ -210,11 +194,11 @@ cv:
         date: '2026-07-02'
         highlights:
           - >-
-            Langfuse tracing, quality, latency, and cost analysis.
+            Demonstrated Langfuse tracing to analyze LLM quality, latency, and cost.
           - >-
-            Hands-on evaluation, datasets, regression, and decision gates.
+            Guided hands-on evaluation using datasets, regression tests, and decision gates.
           - >-
-            Hands-on specifications, implementation, and verification.
+            Guided hands-on specification, implementation, and verification with Spec-kit.
         event_title: '[AI Enterprise 2026](https://aienterprise.ithome.com.tw/2026/)'
         presentation_titles: LLM Observability to Decision Systems / LLM Observability Workshop /
           Spec-driven Development with Spec-kit
@@ -244,224 +228,12 @@ cv:
         presentation_titles: Spec-driven AI-Enhanced DevOps
         source_links: >-
           https://devopsdays.tw/2026/session/4764 https://chechia.net/slides/2026-06-25-speckit-devops/
-      - name: '[Kubernetes Summit 2025](https://k8s.ithome.com.tw/2025/) — [etcd & Kubernetes](https://chechia.net/slides/2025-10-22-etcd-workshop/)
-          / [RAG + K8sGPT](https://chechia.net/slides/2025-10-23-k8sgpt-rag/) · control plane, diagnostics'
-        date: Oct. 22–23, 2025
-        event_title: '[Kubernetes Summit 2025](https://k8s.ithome.com.tw/2025/)'
-        presentation_titles: Get Started with etcd & Kubernetes / RAG + K8sGPT
-        keywords: control plane, diagnostics
-        compact_date: Oct 2025
-        layout: compact
-        source_links: >-
-          https://k8s.ithome.com.tw/2025/ https://k8s.ithome.com.tw/2025/workshop-page/4105 https://chechia.net/slides/2025-10-22-etcd-workshop/
-          https://k8s.ithome.com.tw/2025/session-page/4081 https://chechia.net/slides/2025-10-23-k8sgpt-rag/
-      - name: '[Hello World Dev Conf 2025](https://hwdc.ithome.com.tw/2025/lab-page/4003) — [Enterprise
-          RAG](https://chechia.net/slides/2025-10-15-hello-dev-rag/) · embeddings, evaluation'
-        date: '2025-10-15'
-        event_title: '[Hello World Dev Conf 2025](https://hwdc.ithome.com.tw/2025/lab-page/4003)'
-        presentation_titles: Enterprise RAG, from Embeddings to Evaluation
-        keywords: embeddings, evaluation
-        compact_date: Oct 2025
-        layout: compact
-        source_links: >-
-          https://hwdc.ithome.com.tw/2025/lab-page/4003 https://chechia.net/slides/2025-10-15-hello-dev-rag/
-      - name: '[COSCUP 2025](https://coscup.org/2025/) — [MCP & Agent Protocols](https://chechia.net/slides/2025-08-09-coscup-mcp-agent/)
-          · tools, agent servers'
-        date: '2025-08-09'
-        event_title: '[COSCUP 2025](https://coscup.org/2025/)'
-        presentation_titles: Model Context Protocol and AI Agent Protocol
-        keywords: tools, agent servers
-        compact_date: Aug 2025
-        layout: compact
-        source_links: >-
-          https://coscup.org/2025/ https://chechia.net/slides/2025-08-09-coscup-mcp-agent/
-      - name: '[Cloud Summit 2025](https://cloudsummit.ithome.com.tw/2025/session-page/3668) — [Enterprise
-          RAG](https://chechia.net/slides/2025-07-02-cloud-summit-rag/) · knowledge bases'
-        date: '2025-07-03'
-        event_title: '[Cloud Summit 2025](https://cloudsummit.ithome.com.tw/2025/session-page/3668)'
-        presentation_titles: Conversational Enterprise Knowledge Bases with RAG
-        keywords: knowledge bases
-        compact_date: Jul 2025
-        layout: compact
-        source_links: >-
-          https://cloudsummit.ithome.com.tw/2025/session-page/3668 https://chechia.net/slides/2025-07-02-cloud-summit-rag/
-      - name: '[DevOpsDay 2025](https://devopsdays.tw/2025/workshop-page/3788) — [RAG Workshop](https://chechia.net/slides/2025-06-05-devops-rag-internal-ai/)
-          · LangChain, Qdrant'
-        date: '2025-06-05'
-        event_title: '[DevOpsDay 2025](https://devopsdays.tw/2025/workshop-page/3788)'
-        presentation_titles: Building Enterprise AI Knowledge Bases with RAG
-        keywords: LangChain, Qdrant
-        compact_date: Jun 2025
-        layout: compact
-        source_links: >-
-          https://devopsdays.tw/2025/workshop-page/3788 https://chechia.net/slides/2025-06-05-devops-rag-internal-ai/
-      - name: '[Kubernetes Summit 2024](https://k8s.ithome.com.tw/2024/) — [Cluster Upgrades](https://chechia.net/slides/2024-10-23-upgrade-k8s-cluster/)
-          / [etcd Workshop](https://chechia.net/slides/2024-10-24-etcd-workshop/) · control plane'
-        date: Oct. 23–24, 2024
-        event_title: '[Kubernetes Summit 2024](https://k8s.ithome.com.tw/2024/)'
-        presentation_titles: Upgrade a VM-Based Cluster / Get Started with etcd & Kubernetes
-        keywords: control plane
-        compact_date: Oct 2024
-        layout: compact
-        source_links: >-
-          https://k8s.ithome.com.tw/2024/ https://k8s.ithome.com.tw/2024/session-page/3266 https://chechia.net/slides/2024-10-23-upgrade-k8s-cluster/
-          https://k8s.ithome.com.tw/2024/workshop-page/3259 https://chechia.net/slides/2024-10-24-etcd-workshop/
-      - name: '[HashiCorp Vault Database Credentials Webinar](https://www.omniwaresoft.com.tw/all-events/aicloud-webinar-20240814-0828/)
-          — [Database Credentials](https://chechia.net/slides/2024-08-28-hashicorp-vault-database/) ·
-          Vault, IAM'
-        date: '2024-08-28'
-        event_title: '[HashiCorp Vault Database Credentials Webinar](https://www.omniwaresoft.com.tw/all-events/aicloud-webinar-20240814-0828/)'
-        presentation_titles: Managing Database Credentials with HashiCorp Vault
-        keywords: Vault, IAM
-        compact_date: Aug 2024
-        layout: compact
-        source_links: >-
-          https://www.omniwaresoft.com.tw/all-events/aicloud-webinar-20240814-0828/ https://chechia.net/slides/2024-08-28-hashicorp-vault-database/
-      - name: '[Cloud Summit 2024](https://cloudsummit.ithome.com.tw/2024/session-page/2620) — [Cloud
-          Savings](https://chechia.net/slides/2024-07-03-saving-money-on-cloud-k8s/) · AWS, autoscaling'
-        date: '2024-07-03'
-        event_title: '[Cloud Summit 2024](https://cloudsummit.ithome.com.tw/2024/session-page/2620)'
-        presentation_titles: Cloud Infrastructure Saving Engineering
-        keywords: AWS, autoscaling
-        compact_date: Jul 2024
-        layout: compact
-        source_links: >-
-          https://cloudsummit.ithome.com.tw/2024/session-page/2620 https://chechia.net/slides/2024-07-03-saving-money-on-cloud-k8s/
-      - name: '[SRE Conference 2024](https://sre.ithome.com.tw/2024/session-page/2548) — [Cloud Savings](https://chechia.net/slides/2024-04-26-saving-money-on-cloud-k8s/)
-          · cost awareness'
-        date: '2024-04-26'
-        event_title: '[SRE Conference 2024](https://sre.ithome.com.tw/2024/session-page/2548)'
-        presentation_titles: Cloud Infrastructure Saving Engineering
-        keywords: cost awareness
-        compact_date: Apr 2024
-        layout: compact
-        source_links: >-
-          https://sre.ithome.com.tw/2024/session-page/2548 https://chechia.net/slides/2024-04-26-saving-money-on-cloud-k8s/
-      - name: '[Kubernetes Summit 2023](https://k8s.ithome.com.tw/2023/session-page/2331) — [Resource
-          as Code](https://chechia.net/slides/2023-10-25-k8s-resource-as-code/) · GitOps, Argo CD'
-        date: '2023-10-25'
-        event_title: '[Kubernetes Summit 2023](https://k8s.ithome.com.tw/2023/session-page/2331)'
-        presentation_titles: Resource as Code for Kubernetes, Stop kubectl apply
-        keywords: GitOps, Argo CD
-        compact_date: Oct 2023
-        layout: compact
-        source_links: >-
-          https://k8s.ithome.com.tw/2023/session-page/2331 https://chechia.net/slides/2023-10-25-k8s-resource-as-code/
-      - name: '[DevOpsDay 2023](https://devopsdays.tw/2023/session-page/2279) — [Vault Operations](https://chechia.net/slides/2023-09-26-devopsday-2023-vault/)
-          · Terraform, secrets'
-        date: '2023-09-26'
-        event_title: '[DevOpsDay 2023](https://devopsdays.tw/2023/session-page/2279)'
-        presentation_titles: Practical Self-Hosted HashiCorp Vault
-        keywords: Terraform, secrets
-        compact_date: Sep 2023
-        layout: compact
-        source_links: >-
-          https://devopsdays.tw/2023/session-page/2279 https://chechia.net/slides/2023-09-26-devopsday-2023-vault/
-      - name: '[HashiCorp Vault on AWS & Kubernetes](https://www.accupass.com/event/2304180633007080095620)
-          — [Cloud Secrets](https://docs.google.com/presentation/d/1iex9lm89OCIR8IAoD1RPe4vcW--bcKBmMHoixDybqP8/edit?usp=sharing)
-          · AWS, Kubernetes'
-        date: '2023-05-10'
-        event_title: '[HashiCorp Vault on AWS & Kubernetes](https://www.accupass.com/event/2304180633007080095620)'
-        presentation_titles: Secrets Management across Cloud and On-Premises Environments
-        keywords: AWS, Kubernetes
-        compact_date: May 2023
-        layout: compact
-        source_links: >-
-          https://www.accupass.com/event/2304180633007080095620 https://docs.google.com/presentation/d/1iex9lm89OCIR8IAoD1RPe4vcW--bcKBmMHoixDybqP8/edit?usp=sharing
-      - name: '[iThome DevOpsDay 2022](https://devopsdays.tw/speaker-page/62) — [Policy as Code](https://docs.google.com/presentation/d/1yawazO1B_sP5Yiav-XLGJXW3ZS2JTV0wGuJwhrUKQ3A/)
-          · Terraform'
-        date: '2022-09-15'
-        event_title: '[iThome DevOpsDay 2022](https://devopsdays.tw/speaker-page/62)'
-        presentation_titles: Policy as Code for Terraform; adoption and infrastructure-delivery
-          practices
-        keywords: Terraform
-        compact_date: Sep 2022
-        layout: compact
-        source_links: >-
-          https://devopsdays.tw/speaker-page/62 https://docs.google.com/presentation/d/1yawazO1B_sP5Yiav-XLGJXW3ZS2JTV0wGuJwhrUKQ3A/
-      - name: '[COSCUP 2022](https://coscup.org/2022/zh-TW/session/9HRTEC) — [Time-Series Databases](https://docs.google.com/presentation/d/1PZryGImYRALMJfbEMuf_jPd2P-qzIwDmVd5DgXSuqq0/edit)
-          · Kubernetes'
-        date: '2022-07-30'
-        event_title: '[COSCUP 2022](https://coscup.org/2022/zh-TW/session/9HRTEC)'
-        presentation_titles: Operating time-series databases on Kubernetes
-        keywords: Kubernetes
-        compact_date: Jul 2022
-        layout: compact
-        source_links: >-
-          https://coscup.org/2022/zh-TW/session/9HRTEC https://docs.google.com/presentation/d/1PZryGImYRALMJfbEMuf_jPd2P-qzIwDmVd5DgXSuqq0/edit
-      - name: '[Cloud & Edge Summit 2022](https://cloudsummit.ithome.com.tw/2022/session-page/889) — [Kubernetes
-          Failures](https://docs.google.com/presentation/d/1jIQBPQ2T4XESTOtaW441KkdatJo6mONZVGf-26CgSdc/edit)
-          · incidents'
-        date: '2022-07-26'
-        event_title: '[Cloud & Edge Summit 2022](https://cloudsummit.ithome.com.tw/2022/session-page/889)'
-        presentation_titles: Kubernetes failure stories and lessons from incident reports
-        keywords: incidents
-        compact_date: Jul 2022
-        layout: compact
-        source_links: >-
-          https://cloudsummit.ithome.com.tw/2022/session-page/889 https://docs.google.com/presentation/d/1jIQBPQ2T4XESTOtaW441KkdatJo6mONZVGf-26CgSdc/edit
-      - name: '[Cloud & Edge Summit 2021](https://chechia.net/posts/2021-11-16-ithome-cloud-summit-vault/)
-          — [Vault Key Management](https://slides.com/chechiachang/terraform-introduction-a56697) · Kubernetes,
-          IaC'
-        date: '2021-11-16'
-        event_title: '[Cloud & Edge Summit 2021](https://chechia.net/posts/2021-11-16-ithome-cloud-summit-vault/)'
-        presentation_titles: Secrets management with HashiCorp Vault, Kubernetes, and Terraform
-        keywords: Kubernetes, IaC
-        compact_date: Nov 2021
-        layout: compact
-        source_links: >-
-          https://chechia.net/posts/2021-11-16-ithome-cloud-summit-vault/ https://slides.com/chechiachang/terraform-introduction-a56697
-      - name: '[Cloud Native Taiwan Year-End Meetup 2020](https://cntug.kktix.cc/events/year-end-2020)
-          — [Vault on Public Clouds](https://slides.com/chechiachang/terraform-introduction-a56697) ·
-          IAM'
-        date: '2020-12-18' # Date verified against official KKTIX event startDate.
-        event_title: '[Cloud Native Taiwan Year-End Meetup 2020](https://cntug.kktix.cc/events/year-end-2020)'
-        presentation_titles: HashiCorp Vault for Kubernetes applications on public clouds
-        keywords: IAM
-        compact_date: Dec 2020
-        layout: compact
-        source_links: >-
-          https://cntug.kktix.cc/events/year-end-2020 https://slides.com/chechiachang/terraform-introduction-a56697
-      - name: '[GDG DevFest — Taipei 2018 & Kaohsiung 2019](https://devfest-taipei-2018.firebaseapp.com/)
-          — Face Recognition · computer vision'
-        date: Nov. 17 2018, Dec. 7 2019
-        event_title: '[GDG DevFest — Taipei 2018 & Kaohsiung 2019](https://devfest-taipei-2018.firebaseapp.com/)'
-        presentation_titles: Introductory face-recognition project
-        keywords: computer vision
-        compact_date: Nov 2018 / Dec 2019
-        layout: compact
-        source_links: >-
-          https://devfest-taipei-2018.firebaseapp.com/
-      - name: '[COSCUP 2018](https://coscup.org/2018/programs/kubernetes-apiserver) — [API Server Source](https://hackmd.io/c/coscup18-source/%2Fcoscup18-source-kubernetes-apiserver)
-          · auth, REST'
-        date: '2018-08-11'
-        event_title: '[COSCUP 2018](https://coscup.org/2018/programs/kubernetes-apiserver)'
-        presentation_titles: Reading Kubernetes API Server Source Code
-        keywords: auth, REST
-        compact_date: Aug 2018
-        layout: compact
-        source_links: >-
-          https://coscup.org/2018/programs/kubernetes-apiserver https://hackmd.io/c/coscup18-source/%2Fcoscup18-source-kubernetes-apiserver
-      - name: '[Kubernetes Summit 2018](https://k8s.ithome.com.tw/2018/index.html) — Networking · models,
-          implementations'
-        date: '2018-06-04'
-        event_title: '[Kubernetes Summit 2018](https://k8s.ithome.com.tw/2018/index.html)'
-        presentation_titles: Kubernetes Networking Overview
-        keywords: models, implementations
-        compact_date: Jun 2018
-        layout: compact
-        source_links: >-
-          https://k8s.ithome.com.tw/2018/index.html
-      - name: '[Cloud & Edge Summit 2018](https://cloudsummit.ithome.com.tw/2018/speaker-inner.html#s3310)
-          — GPU Scheduling · Kubernetes'
-        date: '2018-05-16'
-        event_title: '[Cloud & Edge Summit 2018](https://cloudsummit.ithome.com.tw/2018/speaker-inner.html#s3310)'
-        presentation_titles: Scheduling GPU Resources on Kubernetes
-        keywords: Kubernetes
-        compact_date: May 2018
-        layout: compact
-        source_links: >-
-          https://cloudsummit.ithome.com.tw/2018/speaker-inner.html#s3310
+      - name: Speaking history
+        summary: >-
+          More than 30 talks and workshops overall, including 6 in 2025, 5 in 2024, and 3 in 2023.
+          Earlier sessions covered Kubernetes, Terraform, HashiCorp Vault, cloud operations, and AI
+          engineering at COSCUP, DevOpsDays Taiwan, Cloud Summit, Kubernetes Summit, and community events.
+          [Full speaking history, event references, and presentation materials](https://chechia.net/speaking/).
     Education:
       # Source: user-pasted LinkedIn Education; user confirmed degrees were not completed.
       - institution: National Taiwan University
@@ -480,7 +252,7 @@ cv:
       # Organizer period confirmed by user: 2018–2020. Supporting Meetup event pages linked below.
       # User-supplied Facebook group and Meetup event references.
       - name: '[Golang Taipei Meetup](https://www.facebook.com/groups/269001993248363)'
-        summary: Organizer (2018–2020)
+        summary: Organizer
         start_date: 2018
         end_date: 2020
         highlights:
@@ -496,7 +268,7 @@ cv:
       # User mapping: 2019 series = 11th edition; 2020 = 12th; 2021 = 13th. Award year 2020 for edition 11 retained as supplied.
         highlights:
           - >-
-            7 years in the Microsoft MVP program; categories: Cloud and Datacenter Management / Datacenter
+            MVP since 2020; categories: Cloud and Datacenter Management / Datacenter
             Management (Group Policy, System Center).
       - name: '[iThome Ironman Challenge](https://ithelp.ithome.com.tw/users/20120327)'
         highlights:
@@ -525,11 +297,6 @@ cv:
         summary: >-
           Built an iOS face-recognition app showing GitHub contributions.
         start_date: '2018-01'
-        end_date: '2018-08'
-      - name: '[AI Platform & Kubernetes Installer](https://github.com/linkernetworks/vortex-installer)'
-        summary: >-
-          Built cross-cloud Kubernetes and AI installers with Ansible and Bash.
-        start_date: '2017-09'
         end_date: '2018-08'
       - name: '[Open-Source Contributions](https://github.com/chechiachang)'
         summary: >-

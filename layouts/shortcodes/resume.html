@@ -10,6 +10,9 @@
   {{- range $cv.social_networks }}
   <li><a href="{{ printf (index $networks .network) .username }}">{{ .network }}: {{ .username }}</a></li>
   {{- end }}
+  {{- range $cv.custom_connections }}
+  <li><a href="{{ .url }}">{{ if eq .fontawesome_icon "linkedin" }}LinkedIn: {{ end }}{{ .placeholder }}</a></li>
+  {{- end }}
 </ul>
 {{- range slice "Summary" "Skills" "Work Experience" "Talks & Workshops" "Education" "Community" "Honors & Awards" "Projects" -}}
   {{- $section := . -}}

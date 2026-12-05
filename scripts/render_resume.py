@@ -14,6 +14,10 @@ def compact_talks_typst(source, entries):
     """Apply compact historical rows only inside the Talks & Workshops section."""
     import json
 
+    entries = [entry for entry in entries if isinstance(entry, dict)]
+    if not any(entry.get("layout") == "compact" for entry in entries):
+        return source
+
     start = source.index("== Talks & Workshops\n")
     end = source.find("\n== ", start + 1)
     if end == -1:
@@ -80,7 +84,8 @@ def refresh_experience(document, as_of):
     total, devops = set(), set()
     for role in sections["Work Experience"]:
         months = employment_months(role, as_of)
-        role["summary"] = f"Tenure: {duration_label(len(months))}."
+        if str(role.get("summary", "")).startswith("Tenure:"):
+            role.pop("summary")
         total.update(months)
         position = role["position"].casefold()
         if any(term in position for term in ("devops", "site reliability", "sre")):
@@ -135,11 +140,14 @@ def main():
     typst.Compiler = partial(typst.Compiler, package_cache_path=str(ROOT / "tmp/typst-cache"))
     generated = output / "Che_Chia_Chang_CV.pdf"
     generated.unlink(missing_ok=True)
+    typst_source = output / "Che_Chia_Chang_CV.typ"
+    typst_source.unlink(missing_ok=True)
     app([
         "render", str(source), "--output-folder", str(output),
         "--dont-generate-markdown", "--dont-generate-png", "--dont-generate-pdf",
     ], standalone_mode=False)
-    typst_source = output / "Che_Chia_Chang_CV.typ"
+    if not typst_source.exists():
+        raise ValueError("RenderCV did not generate Typst; check resume validation errors")
     typst_source.write_text(compact_talks_typst(
         typst_source.read_text(), document["cv"]["sections"]["Talks & Workshops"],
     ))
