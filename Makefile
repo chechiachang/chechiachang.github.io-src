@@ -21,6 +21,11 @@ slides: title
 dev:
 	hugo server --disableFastRender --bind 0.0.0.0 --port 1313
 
+.PHONY: resume
+resume:
+	mkdir -p tmp
+	UV_CACHE_DIR="$(CURDIR)/tmp/uv-cache" TMPDIR="$(CURDIR)/tmp" uv run --no-project --python 3.13 --with 'rendercv[full]==2.8' python scripts/render_resume.py
+
 prod:
 	git restore docs
 	hugo server --disableFastRender -e production --bind 0.0.0.0 --port 1313

@@ -1,5 +1,9 @@
 # Conferences
 
+- [R-Ladies Taipei 2026/12](https://www.accupass.com/event/2611010234381865316314)
+- 2026 Platform Engineering Day
+- 2026 Hello World Dev Conf
+- 2026 COSCUP
 - 2026 DevOpsDay
 - 2026 Ithome AI Enterprise
 - 2026 Ithome Cloud Summit

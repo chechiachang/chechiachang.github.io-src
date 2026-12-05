@@ -1,0 +1,53 @@
+{{- $source := .Site.Data.resume.cv -}}
+{{- $cv := $source.cv -}}
+<h2>{{ $cv.name }}</h2>
+<p>{{ $cv.headline }}</p>
+<p>Last updated: {{ partial "resume-date.html" $source.settings.current_date }}.</p>
+<ul>
+  <li><a href="tel:{{ replace $cv.phone " " "" }}">{{ $cv.phone }}</a></li>
+  <li><a href="mailto:{{ $cv.email }}">{{ $cv.email }}</a></li>
+  <li><a href="{{ $cv.website }}">{{ $cv.website }}</a></li>
+  {{- $networks := dict "GitHub" "https://github.com/%s" "LinkedIn" "https://www.linkedin.com/in/%s" -}}
+  {{- range $cv.social_networks }}
+  <li><a href="{{ printf (index $networks .network) .username }}">{{ .network }}: {{ .username }}</a></li>
+  {{- end }}
+</ul>
+{{- range slice "Summary" "Skills" "Work Experience" "Talks & Workshops" "Education" "Community" "Honors & Awards" "Projects" -}}
+  {{- $section := . -}}
+  {{- with index $cv.sections $section }}
+<section>
+  <h2 id="{{ anchorize $section }}">{{ $section }}</h2>
+    {{- range . -}}
+      {{- if reflect.IsMap . }}
+        {{- if and (eq $section "Talks & Workshops") (eq .layout "compact") }}
+  <div class="resume-talk-compact">
+    <span>{{ .name | markdownify }}</span>
+    <span class="resume-talk-date">{{ .compact_date }}</span>
+  </div>
+        {{- else if .label }}
+  <p><strong>{{ .label }}:</strong> {{ .details | markdownify }}</p>
+        {{- else }}
+  <h3>{{ or .company .institution .name | markdownify }}</h3>
+        {{- with .position }}<p>{{ . }}</p>{{ end -}}
+        {{- with .degree }}<p>{{ . }}</p>{{ end -}}
+        {{- with .area }}<p>{{ . }}</p>{{ end -}}
+        {{- with .location }}<p>{{ . }}</p>{{ end -}}
+        {{- if .date }}
+  <p>{{ partial "resume-date.html" .date }}</p>
+        {{- else if .start_date }}
+  <p>{{ partial "resume-date.html" .start_date }} – {{ partial "resume-date.html" (default "present" .end_date) }}</p>
+        {{- end -}}
+        {{- with .summary }}<p>{{ . | markdownify }}</p>{{ end -}}
+        {{- with .highlights }}
+  <ul>
+          {{- range . }}<li>{{ . | markdownify }}</li>{{ end }}
+  </ul>
+        {{- end -}}
+        {{- end -}}
+      {{- else }}
+  <p>{{ . | markdownify }}</p>
+      {{- end -}}
+    {{- end }}
+</section>
+  {{- end -}}
+{{- end }}
