@@ -2981,5 +2981,12 @@ signed by A&lt;/p&gt;</description>
       <guid>https://chechia.net/resume/</guid>
       <description>Che Chia Chang&amp;#39;s experience, talks, education, and projects.</description>
     </item>
+    <item>
+      <title>Speaking</title>
+      <link>https://chechia.net/speaking/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://chechia.net/speaking/</guid>
+      <description>Che Chia Chang’s conference talks, workshops, and community presentations.</description>
+    </item>
   </channel>
 </rss>
